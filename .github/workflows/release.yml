@@ -113,7 +113,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: block
           # GitHub's hosts serve the checkout, the actions, the caches and the
@@ -204,7 +204,7 @@ jobs:
       id-token: write # the OIDC token Sigstore certifies
       attestations: write # storing the provenance attestation
     steps:
-      - uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: block
           # GitHub's hosts serve the checkout, the actions, the caches and the
@@ -328,7 +328,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: block
           # GitHub's hosts serve the checkout, the actions, the caches and the
@@ -399,7 +399,7 @@ jobs:
       id-token: write # the OIDC token Sigstore certifies
       attestations: write # storing the provenance attestation
     steps:
-      - uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: block
           # GitHub's hosts serve the checkout, the actions, the caches and the
