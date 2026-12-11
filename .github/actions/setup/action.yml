@@ -11,7 +11,7 @@ runs:
     # closure, plus every path a restore-by-prefix carries forward from older
     # lock files, and unpacking it is slower than the substitution it would
     # replace.
-    - uses: DeterminateSystems/determinate-nix-action@d807decd753207f0fad037e6bef17ded35c92b04 # v3.24.5
+    - uses: DeterminateSystems/determinate-nix-action@cd3e3d6d91e9e7ba9b416a3ad5e5ea1fbc2c072f # v3.25.0
       # Turns off the installer's OpenTelemetry usage reporting at the source
       # rather than allowing its endpoint. The nix_installer check holds
       # every flake repository to this, on the step itself.
