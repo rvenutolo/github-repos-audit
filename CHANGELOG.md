@@ -4,6 +4,12 @@ Every release of this tool, newest first. Sections list the changes merged
 since the release before them. What a version number means is in the
 [Versioning section of the README](README.md#versioning).
 
+## v13.0.1
+
+### Fixes
+
+- **deps:** update module golang.org/x/text to v0.45.0
+
 ## v13.0.0
 
 ### Breaking changes
